@@ -4,9 +4,8 @@ App Android nativa (Kotlin + Jetpack Compose) para generar códigos de barras **
 
 ## Instalar el APK
 
-1. En GitHub abre la pestaña **Actions** y entra en la ejecución más reciente con marca verde.
-2. En **Artifacts** descarga `Akyz_Barcode_Generator-debug-apk` (necesitas iniciar sesión en GitHub).
-3. Descomprime el ZIP y abre `app-debug.apk` en el teléfono. Android pedirá permitir la instalación desde esa app.
+1. Desde el teléfono, descarga [Akyz_Barcode_Generator.apk](https://github.com/akyz2600-creator/Akyz_Barcode_Generator/releases/download/v1.0.0/Akyz_Barcode_Generator.apk).
+2. Ábrelo y permite la instalación desde el navegador si Android lo pide.
 
 Si Android rechaza una actualización, desinstala la versión anterior: cada compilación de CI usa una firma de depuración distinta.
 
