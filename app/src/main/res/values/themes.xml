@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.AkyzBarcode" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/akyz_background</item>
+    </style>
+</resources>
